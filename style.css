@@ -1,0 +1,66 @@
+/* Общие стили для сброса и базового оформления */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* --- Стили для хедера --- */
+.main {
+    background-color: green; /* Темный фон */
+    color: white;
+    padding: 15px 30px;
+    display: flex; /* Используем Flexbox */
+    justify-content: space-between; /* Распределяем элементы по краям */
+    align-items: center; /* Выравниваем элементы по центру вертикали */
+    /* Дополнительно: можно сделать хедер фиксированным */
+    /* position: fixed; 
+    width: 100%;
+    top: 0;
+    z-index: 1000; */
+}
+
+/* Стили для логотипа */
+.name a {
+    color: white;
+    text-decoration: none; /* Убираем подчеркивание */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Стили для навигационного меню */
+.list {
+    list-style: none; /* Убираем маркеры списка */
+    display: flex; /* Используем Flexbox для пунктов меню */
+    gap: 20px; /* Отступ между пунктами меню */
+}
+
+.list-item a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 5px 10px;
+    transition: color 0.3s; /* Плавный переход для эффекта наведения */
+}
+.start{
+    text-align: center;
+    margin-top: 35px;
+    background-color: lightgray;
+    padding: 20px;
+}
+.abc p{
+    font-size: 25px;
+    text-align: center;
+    margin-top: 10px;
+    background-color: green;
+    color: aliceblue;
+    border-radius: 15px;
+}
+h2{
+    text-align: center;
+    
+}
